@@ -1,0 +1,9 @@
+dataset/
+predict test/
+archive/
+*.zip
+*.pth
+.venv/
+__pycache__/
+.idea/
+inspect_model.py
